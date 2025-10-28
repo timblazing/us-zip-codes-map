@@ -2,7 +2,7 @@
 
 Interactive map visualization of all US zip code boundaries using vector tiles for fast, efficient rendering.
 
-!(Example)[example.png]
+![Example](example.png)
 
 ## Features
 
