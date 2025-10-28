@@ -48,3 +48,6 @@ coverage
 .cache
 tmp
 temp
+
+# Large data files
+apps/web/public/
